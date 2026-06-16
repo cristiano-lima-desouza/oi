@@ -2,6 +2,30 @@
 
 Programa simples em Assembly RISC-V que imprime uma representação em ASCII do escudo do Vasco da Gama na tela.
 
+## Prévia da saída
+
+```text
+        .----------------------------.
+       /        VASCO DA GAMA        \
+      /--------------------------------\
+      |                                |
+      |  CRVG                 ////     |
+      |                      ////      |
+      |        +            ////       |
+      |        |           ////        |
+      |      --+--        ////         |
+      |        |         ////          |
+      |        +        ////           |
+      |                ////            |
+      |               ////             |
+      |                                |
+      '-----------.        .-----------'
+                   \      /
+                    \    /
+                     \  /
+                      \/
+```
+
 ## Como executar
 
 Use um simulador RISC-V compatível com as chamadas de sistema do RARS/Venus.
